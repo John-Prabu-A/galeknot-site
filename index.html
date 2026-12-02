@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeknot: Stormline Courier</title>
+  <meta name="description" content="Galeknot: Stormline Courier — an offline-first, story-led 2D mobile action runner. Thread the storm. Bring the sky home.">
+  <style>
+    :root {
+      --sky-deep: #070b17;
+      --sky-mid: #0e182e;
+      --panel: #111f3a;
+      --panel-border: rgba(156, 233, 216, 0.22);
+      --cream: #f2ead6;
+      --muted: #b9c7dc;
+      --teal: #9ce9d8;
+      --gold: #f4cf7a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #142548 0%, var(--sky-deep) 68%);
+      color: var(--cream);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--panel-border);
+      background: rgba(7, 11, 23, 0.85);
+    }
+    .nav-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 1rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cream);
+      font-size: 1rem;
+    }
+    nav { display: flex; gap: 1.25rem; font-size: 0.95rem; }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+    .hero {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .eyebrow {
+      color: var(--teal);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin: 0 0 0.5rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      letter-spacing: 0.1em;
+      color: var(--cream);
+    }
+    .tagline {
+      margin: 0.75rem auto 1.25rem;
+      font-size: 1.2rem;
+      color: var(--gold);
+      font-weight: 500;
+    }
+    .lead {
+      max-width: 660px;
+      margin: 0 auto 2rem;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 600;
+      border: 1px solid var(--panel-border);
+      background: rgba(156, 233, 216, 0.12);
+      color: var(--cream);
+    }
+    .btn-primary {
+      background: var(--teal);
+      color: #071222;
+      border-color: var(--teal);
+    }
+    .btn:hover, .btn:focus-visible {
+      text-decoration: none;
+      filter: brightness(1.08);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 14px;
+      padding: 1.4rem;
+    }
+    .card h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+      color: var(--gold);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 2.5rem;
+      border-top: 1px solid var(--panel-border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">Galeknot</a>
+      <nav aria-label="Primary">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support &amp; FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Stormline Courier</p>
+      <h1>GALEKNOT</h1>
+      <p class="tagline">Thread the storm. Bring the sky home.</p>
+      <p class="lead">
+        The wind-lines above Aeralune are tearing. Fly as rookie sky-courier Sori through five
+        authored storm districts, pulse incoming sentries, weave through hazards, recover route clues
+        in your wind journal, and choose how the city shares the final weather-knot.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="privacy.html">Privacy Policy</a>
+        <a class="btn" href="support.html">Support &amp; FAQ</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Highlights">
+      <article class="card">
+        <h2>Offline-First Story</h2>
+        <p>
+          Play all five delivery routes offline. Every route, story memory, and capped gear upgrade
+          can be earned through play — the ending is never locked behind a purchase.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Zero Trackers &amp; Zero Ads</h2>
+        <p>
+          Galeknot has no account system, no third-party analytics, no advertising SDKs, and no
+          background telemetry. Your save stays on your device.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Comfort &amp; Accessibility</h2>
+        <p>
+          Includes high-contrast visuals, reduced-motion mode, left-handed mirrored touch controls,
+          screen-reader status summaries, and a two-step local progress reset.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>Galeknot: Stormline Courier · Published by JP Dev Land (John Prabu Antonysamy) · <code>com.jpdevland.galeknot</code></span>
+    <span>
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="https://github.com/John-Prabu-A/Galeweft/issues">Report an Issue</a>
+    </span>
+  </footer>
+</body>
+</html>
